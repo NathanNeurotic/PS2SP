@@ -3514,6 +3514,45 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.1042.2.1.4",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.1042.2.1.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.1042.2.1.4"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.172.4",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.172.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.172.4"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.27.12",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.27.12",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.27.12"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.5.16",
         "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.5.16",
         "keywords": [
@@ -60976,6 +61015,111 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib@cygwin-1_7_29-release-branchpoint — winsup/cygserver",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-1_7_29-release-branchpoint/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-1_7_29-release-branchpoint",
+          "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-2.0 — libgloss/or1k",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-2.0/libgloss/or1k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-2.0",
+          "libgloss/or1k"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-2.0 — libgloss/or1k/boards",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-2.0/libgloss/or1k/boards",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-2.0",
+          "libgloss/or1k/boards"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-64bit-branch — winsup/doc",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-64bit-branch/winsup/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-64bit-branch",
+          "winsup/doc"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-acl — winsup/cygserver",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-acl/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-acl",
+          "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@ee-v4.1.0 — libgloss/or1k",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/ee-v4.1.0/libgloss/or1k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "ee-v4.1.0",
+          "libgloss/or1k"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@ee-v4.1.0 — libgloss/or1k/boards",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/ee-v4.1.0/libgloss/or1k/boards",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "ee-v4.1.0",
+          "libgloss/or1k/boards"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/ps2-packer@master — lzma",
         "url": "https://github.com/Jay-Jay-OPL/ps2-packer/tree/master/lzma",
         "keywords": [
@@ -63149,6 +63293,66 @@
           "Kaynet3000/EmuCoreX",
           "main",
           "app/src/main/cpp/pcsx2/3rdparty/zlib"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@linux-arm64 — port/ui",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/port/ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "port/ui"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@main — port/input",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/input",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/input"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@main — port/render/tools",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/render/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/render/tools"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@main — port/test",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/test"
         ]
       },
       {
@@ -105138,6 +105342,96 @@
           "unknowndonthacker/ps2-covers",
           "main",
           "tools"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/cpuinfo",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/cpuinfo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/cpuinfo"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/discord-rpc",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/discord-rpc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/discord-rpc"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/libzip",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/libzip",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — pcsx2",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/pcsx2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "pcsx2"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — pcsx2/GS",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/pcsx2/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "pcsx2/GS"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — tests/ctest/core",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/tests/ctest/core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "tests/ctest/core"
         ]
       },
       {

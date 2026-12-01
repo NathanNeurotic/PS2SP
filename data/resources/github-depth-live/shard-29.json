@@ -3865,6 +3865,19 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.142.2",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.142.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.142.2"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/ps2gl — branch: master",
         "url": "https://github.com/Jay-Jay-OPL/ps2gl/tree/master",
         "keywords": [
@@ -3979,6 +3992,19 @@
           "repository",
           "johnson-cooper/2004sp-ps2port",
           "ps2-loc-angle-fix-test"
+        ]
+      },
+      {
+        "name": "johnson-cooper/PS2SP — branch: codex/fix-external-discovery-ci",
+        "url": "https://github.com/johnson-cooper/PS2SP/tree/codex/fix-external-discovery-ci",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "johnson-cooper/PS2SP",
+          "codex/fix-external-discovery-ci"
         ]
       },
       {
@@ -61046,6 +61072,126 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib@cr-0x9d — winsup/testsuite",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cr-0x9d/winsup/testsuite",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cr-0x9d",
+          "winsup/testsuite"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cv-branch — winsup",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cv-branch/winsup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cv-branch",
+          "winsup"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cv-branch-2 — winsup/mingw/samples",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cv-branch-2/winsup/mingw/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cv-branch-2",
+          "winsup/mingw/samples"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-1-3-3 — winsup/w32api",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-1-3-3/winsup/w32api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-1-3-3",
+          "winsup/w32api"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-3_0-branch — libgloss/hp74x",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-3_0-branch/libgloss/hp74x",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-3_0-branch",
+          "libgloss/hp74x"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-3_0-branch — newlib/libm/mathfp",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-3_0-branch/newlib/libm/mathfp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-3_0-branch",
+          "newlib/libm/mathfp"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@ee-v4.0.0 — libgloss/or1k/boards",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/ee-v4.0.0/libgloss/or1k/boards",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "ee-v4.0.0",
+          "libgloss/or1k/boards"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@ee-v4.0.0 — newlib/libc/xdr",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/ee-v4.0.0/newlib/libc/xdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "ee-v4.0.0",
+          "newlib/libc/xdr"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/ps2-packer@master — stub/lzma",
         "url": "https://github.com/Jay-Jay-OPL/ps2-packer/tree/master/stub/lzma",
         "keywords": [
@@ -62923,6 +63069,21 @@
           "Kaynet3000/EmuCoreX",
           "main",
           "app/src/main/cpp/pcsx2/3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@main — port/save",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/save",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/save"
         ]
       },
       {
@@ -106079,6 +106240,21 @@
           "Un1q32/Butterscotch",
           "x11-backend",
           "src/android/frontend/app"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/soundtouch",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/soundtouch"
         ]
       },
       {

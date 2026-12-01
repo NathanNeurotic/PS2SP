@@ -3579,6 +3579,19 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.1656.2",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.1656.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.1656.2"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.20.4",
         "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.20.4",
         "keywords": [
@@ -3589,6 +3602,19 @@
           "repository",
           "Jay-Jay-OPL/newlib",
           "unlabeled-1.20.4"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.39.2",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.39.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.39.2"
         ]
       },
       {
@@ -3745,6 +3771,19 @@
           "repository",
           "jogdenmt/ps2sdk-ports",
           "master"
+        ]
+      },
+      {
+        "name": "johnson-cooper/PS2SP — branch: fix/discovery-transient-api",
+        "url": "https://github.com/johnson-cooper/PS2SP/tree/fix/discovery-transient-api",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "johnson-cooper/PS2SP",
+          "fix/discovery-transient-api"
         ]
       },
       {
@@ -61271,6 +61310,51 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib@cv-branch — winsup/mingw/samples",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cv-branch/winsup/mingw/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cv-branch",
+          "winsup/mingw/samples"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-acl — libgloss/or1k",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-acl/libgloss/or1k",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-acl",
+          "libgloss/or1k"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@ee-v4.0.0 — winsup",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/ee-v4.0.0/winsup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "ee-v4.0.0",
+          "winsup"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/ps2eth@master — smap-linux",
         "url": "https://github.com/Jay-Jay-OPL/ps2eth/tree/master/smap-linux",
         "keywords": [
@@ -62878,6 +62962,21 @@
           "jrandis/ps2sdk-ports",
           "master",
           "sdl/src"
+        ]
+      },
+      {
+        "name": "jrb00013/asmOS@feat/roadmap-round-2 — platform/ps2",
+        "url": "https://github.com/jrb00013/asmOS/tree/feat/roadmap-round-2/platform/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "jrb00013/asmOS",
+          "feat/roadmap-round-2",
+          "platform/ps2"
         ]
       },
       {
@@ -105561,6 +105660,36 @@
           "ufodriverr/pcsx2",
           "master",
           "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/demangler",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — pcsx2/ps2/Iop",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "pcsx2/ps2/Iop"
         ]
       },
       {

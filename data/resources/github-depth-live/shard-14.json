@@ -4190,6 +4190,58 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.248.2",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.248.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.248.2"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.31.4",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.31.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.31.4"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.44.4",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.44.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.44.4"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.90.2.1.4",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.90.2.1.4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.90.2.1.4"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/ps2rd — branch: test",
         "url": "https://github.com/Jay-Jay-OPL/ps2rd/tree/test",
         "keywords": [
@@ -61203,6 +61255,51 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib@cygwin-2.0 — newlib/libm/mathfp",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-2.0/newlib/libm/mathfp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-2.0",
+          "newlib/libm/mathfp"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-3_0-branch — winsup",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-3_0-branch/winsup",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-3_0-branch",
+          "winsup"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@ee-v4.1.0 — newlib/libm/mathfp",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/ee-v4.1.0/newlib/libm/mathfp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "ee-v4.1.0",
+          "newlib/libm/mathfp"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/newlib@Z-emcb-cygwin_daemon — winsup/bz2lib",
         "url": "https://github.com/Jay-Jay-OPL/newlib/tree/Z-emcb-cygwin_daemon/winsup/bz2lib",
         "keywords": [
@@ -63474,6 +63571,21 @@
           "Kaynet3000/EmuCoreX",
           "main",
           "app/src/main/cpp/pcsx2/3rdparty/libwebp"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@main — port/config",
+        "url": "https://github.com/KClough/ico-pc/tree/main/port/config",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "main",
+          "port/config"
         ]
       },
       {
@@ -105467,6 +105579,96 @@
           "UlissesRibeiro/AthenaEnv",
           "main",
           "modules/ds34usb"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/freesurround",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/freesurround",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/freesurround"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/simpleini",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — pcsx2-qt",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/pcsx2-qt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "pcsx2-qt"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/fmt",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — 3rdparty/vixl",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/3rdparty/vixl",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "3rdparty/vixl"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@soft-float-int-mine — common",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/soft-float-int-mine/common",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "soft-float-int-mine",
+          "common"
         ]
       },
       {

@@ -3826,6 +3826,19 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib — branch: unlabeled-1.1563.2",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/unlabeled-1.1563.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Jay-Jay-OPL/newlib",
+          "unlabeled-1.1563.2"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/ps2client — branch: master",
         "url": "https://github.com/Jay-Jay-OPL/ps2client/tree/master",
         "keywords": [
@@ -4122,6 +4135,19 @@
           "repository",
           "Kauan1936/tyra",
           "master"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc — branch: linux-arm64",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "KClough/ico-pc",
+          "linux-arm64"
         ]
       },
       {
@@ -59526,6 +59552,66 @@
         ]
       },
       {
+        "name": "Jay-Jay-OPL/newlib@cv-branch — winsup/cygwin/regexp",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cv-branch/winsup/cygwin/regexp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cv-branch",
+          "winsup/cygwin/regexp"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cv-branch-2 — winsup/mingw",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cv-branch-2/winsup/mingw",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cv-branch-2",
+          "winsup/mingw"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@cygwin-1-1-4 — winsup/cygwin/testsuite/winsup.api/samples",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/cygwin-1-1-4/winsup/cygwin/testsuite/winsup.api/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "cygwin-1-1-4",
+          "winsup/cygwin/testsuite/winsup.api/samples"
+        ]
+      },
+      {
+        "name": "Jay-Jay-OPL/newlib@ee-v4.0.0 — libgloss/pa",
+        "url": "https://github.com/Jay-Jay-OPL/newlib/tree/ee-v4.0.0/libgloss/pa",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jay-Jay-OPL/newlib",
+          "ee-v4.0.0",
+          "libgloss/pa"
+        ]
+      },
+      {
         "name": "Jay-Jay-OPL/newlib@Z-emcb-cygwin_daemon — winsup/testsuite",
         "url": "https://github.com/Jay-Jay-OPL/newlib/tree/Z-emcb-cygwin_daemon/winsup/testsuite",
         "keywords": [
@@ -61290,6 +61376,21 @@
           "Kaynet3000/EmuCoreX",
           "main",
           "app/src/main/cpp/pcsx2/3rdparty/lz4"
+        ]
+      },
+      {
+        "name": "KClough/ico-pc@linux-arm64 — port/shaders/test",
+        "url": "https://github.com/KClough/ico-pc/tree/linux-arm64/port/shaders/test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "KClough/ico-pc",
+          "linux-arm64",
+          "port/shaders/test"
         ]
       },
       {
@@ -104214,6 +104315,21 @@
           "Un1q32/Butterscotch",
           "devin/ios-port",
           "src/gles/android/app"
+        ]
+      },
+      {
+        "name": "uponthythrone/pcsx2@master — 3rdparty/ccc",
+        "url": "https://github.com/uponthythrone/pcsx2/tree/master/3rdparty/ccc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "uponthythrone/pcsx2",
+          "master",
+          "3rdparty/ccc"
         ]
       },
       {
