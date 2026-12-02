@@ -92,6 +92,28 @@ button { color: inherit; }
 .plaza-orbit-a { width: 680px; height: 680px; left: -430px; top: 240px; }
 .plaza-orbit-b { width: 430px; height: 430px; right: -240px; top: 520px; }
 
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  column-gap: 16px;
+  padding: 2px 12px;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .78rem;
+}
+.project-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+}
+.project-links a:hover, .project-links a:focus-visible {
+  color: var(--text);
+  text-decoration: underline;
+}
+.project-links strong { color: var(--text); }
+
 .site-header {
   position: sticky;
   top: 0;

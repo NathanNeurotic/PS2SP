@@ -14,6 +14,11 @@ const { title, description = site.description } = Astro.props;
 const pageTitle = title ? `${title} — ${site.title}` : `${site.title} — ${site.longTitle}`;
 const path = Astro.url.pathname;
 
+// Shared order from NathanNeurotic/NathanNeurotic's project-links list.
+const relatedProjects = [
+  "RiptOPL", "Launchstation", "PS2-Servers", "launcHER", "Simple-Media-System", "POPSLoader"
+];
+
 const navItems = [
   { href: "/projects", label: "Software", match: ["/projects", "/project/", "/category/"] },
   { href: "/resources", label: "Directory", match: ["/resources"] },
@@ -43,6 +48,13 @@ const navItems = [
       <div class="plaza-orbit plaza-orbit-b"></div>
       <div class="plaza-axis"></div>
     </div>
+
+    <nav class="project-links" aria-label="Related projects">
+      {relatedProjects.map((project) => (
+        <a href={`https://nathanneurotic.github.io/${project}/`}>{project}</a>
+      ))}
+      <strong>PlayStation 2 Software Plaza</strong>
+    </nav>
 
     <header class="site-header">
       <div class="header-inner">
