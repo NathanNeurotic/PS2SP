@@ -1,3 +1,7 @@
+<!-- project-links:start (generated, see https://github.com/NathanNeurotic/NathanNeurotic/tree/main/project-links) -->
+<p align="center"><sub><a href="https://github.com/NathanNeurotic/RiptOPL">RiptOPL</a> · <a href="https://github.com/NathanNeurotic/Launchstation">Launchstation</a> · <a href="https://github.com/NathanNeurotic/PS2-Servers">PS2-Servers</a> · <a href="https://github.com/NathanNeurotic/launcHER">launcHER</a> · <a href="https://github.com/NathanNeurotic/Simple-Media-System">Simple-Media-System</a> · <a href="https://github.com/NathanNeurotic/POPSLoader">POPSLoader</a> · <b>PlayStation 2 Software Plaza</b></sub></p>
+<!-- project-links:end -->
+
 # PS2SP — PlayStation 2 Software Plaza
 https://nathanneurotic.github.io/PS2SP/
 
