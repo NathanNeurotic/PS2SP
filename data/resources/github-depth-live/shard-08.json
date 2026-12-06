@@ -22631,6 +22631,66 @@
         ]
       },
       {
+        "name": "braito4/ico-pc@codex/adaptive-texture-relief — port/platform",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/adaptive-texture-relief/port/platform",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/adaptive-texture-relief",
+          "port/platform"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-cinematic-audio — port/null",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-cinematic-audio/port/null",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-cinematic-audio",
+          "port/null"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/remastered-display — port/input",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/remastered-display/port/input",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/remastered-display",
+          "port/input"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@main — port/render",
+        "url": "https://github.com/braito4/ico-pc/tree/main/port/render",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "main",
+          "port/render"
+        ]
+      },
+      {
         "name": "brenoribeiroarco/AthenaEnv@main — tools",
         "url": "https://github.com/brenoribeiroarco/AthenaEnv/tree/main/tools",
         "keywords": [
@@ -64111,6 +64171,203 @@
         ]
       },
       {
+        "name": "Jeffiest/ChronicleTwo@claude/prompt-generator-tool-wnmfyq — docs/port",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/claude/prompt-generator-tool-wnmfyq/docs/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "claude/prompt-generator-tool-wnmfyq",
+          "docs/port"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/checkpoint-2026-10-11-cutscene — docs/checkpoints/2026-10-11",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/checkpoint-2026-10-11-cutscene/docs/checkpoints/2026-10-11",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/checkpoint-2026-10-11-cutscene",
+          "docs/checkpoints/2026-10-11"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/upstream-50b24b7f-dylan-integration-2026-10-13 — port/src/tests",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/upstream-50b24b7f-dylan-integration-2026-10-13/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/upstream-50b24b7f-dylan-integration-2026-10-13",
+          "port/src/tests"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/upstream-first-2026-10-11 — docs/vu1",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/upstream-first-2026-10-11/docs/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/upstream-first-2026-10-11",
+          "docs/vu1"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port2-p1 — tools",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port2-p1/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port2-p1",
+          "tools"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port2-p3 — tools/weaken",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port2-p3/tools/weaken",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port2-p3",
+          "tools/weaken"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-G1 — tools/weaken",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-G1/tools/weaken",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-G1",
+          "tools/weaken"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-G2 — port/src/tests",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-G2/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-G2",
+          "port/src/tests"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-K5 — tools/weaken",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-K5/tools/weaken",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-K5",
+          "tools/weaken"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-K6 — port/src/tests",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-K6/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-K6",
+          "port/src/tests"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-K7 — tools",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-K7/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-K7",
+          "tools"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-R5 — tools/m2c",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-R5/tools/m2c",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-R5",
+          "tools/m2c",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-R7 — port/src/gfx",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-R7/port/src/gfx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-R7",
+          "port/src/gfx"
+        ]
+      },
+      {
         "name": "jendo42/ps2sdk-ports@cmake_hyperlink — libjpeg_ps2_addons",
         "url": "https://github.com/jendo42/ps2sdk-ports/tree/cmake_hyperlink/libjpeg_ps2_addons",
         "keywords": [
@@ -76217,6 +76474,51 @@
         ]
       },
       {
+        "name": "MrHoss/PS2Recomp@feature/iop-emulator — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/MrHoss/PS2Recomp/tree/feature/iop-emulator/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrHoss/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "MrHoss/PS2Recomp@feature/iop-emulator — ps2xRuntime",
+        "url": "https://github.com/MrHoss/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrHoss/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "MrHoss/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/MrHoss/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrHoss/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "mrjaredbeta/Open-PS2-Loader@copilot/apply-missing-labels-and-comments — modules/iopcore/patches/iremsndpatch",
         "url": "https://github.com/mrjaredbeta/Open-PS2-Loader/tree/copilot/apply-missing-labels-and-comments/modules/iopcore/patches/iremsndpatch",
         "keywords": [
@@ -84994,6 +85296,81 @@
           "pepasjc/GameSync",
           "master",
           "vita"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — games",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — games/rac1/ntsc/src",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac1/ntsc/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac1/ntsc/src"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@master — games/rac4/ntsc/src/libm",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/master/games/rac4/ntsc/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "master",
+          "games/rac4/ntsc/src/libm"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac3/ntsc",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac3/ntsc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac3/ntsc"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — port/media",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/port/media",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "port/media"
         ]
       },
       {

@@ -4112,6 +4112,19 @@
         ]
       },
       {
+        "name": "Komasia/ProjectCane-QOL-Features- — branch: pc-enhancements",
+        "url": "https://github.com/Komasia/ProjectCane-QOL-Features-/tree/pc-enhancements",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Komasia/ProjectCane-QOL-Features-",
+          "pc-enhancements"
+        ]
+      },
+      {
         "name": "konsdor/libsmb2 — branch: builtin-ntlmssp",
         "url": "https://github.com/konsdor/libsmb2/tree/builtin-ntlmssp",
         "keywords": [
@@ -4720,6 +4733,19 @@
           "repository",
           "LucyMaber/Open-PS2-Loader",
           "master"
+        ]
+      },
+      {
+        "name": "Luden02/OrbitPS2-Manager — branch: feat/ember-bincue-import",
+        "url": "https://github.com/Luden02/OrbitPS2-Manager/tree/feat/ember-bincue-import",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Luden02/OrbitPS2-Manager",
+          "feat/ember-bincue-import"
         ]
       },
       {
@@ -21675,6 +21701,81 @@
           "BRAGme/TomClancyModStudio",
           "claude/epic-turing-rcfccd",
           "ps2/tools"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-cinematic-audio — port",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-cinematic-audio/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-cinematic-audio",
+          "port"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-cinematic-audio — port/save",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-cinematic-audio/port/save",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-cinematic-audio",
+          "port/save"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@codex/fix-space-path-libchdr — port/ui",
+        "url": "https://github.com/braito4/ico-pc/tree/codex/fix-space-path-libchdr/port/ui",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "codex/fix-space-path-libchdr",
+          "port/ui"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@main — port/input",
+        "url": "https://github.com/braito4/ico-pc/tree/main/port/input",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "main",
+          "port/input"
+        ]
+      },
+      {
+        "name": "braito4/ico-pc@main — port/render/tools",
+        "url": "https://github.com/braito4/ico-pc/tree/main/port/render/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "braito4/ico-pc",
+          "main",
+          "port/render/tools"
         ]
       },
       {
@@ -61745,6 +61846,128 @@
         ]
       },
       {
+        "name": "Jeffiest/ChronicleTwo@port/checkpoint-2026-10-11-cutscene — port",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/checkpoint-2026-10-11-cutscene/port",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/checkpoint-2026-10-11-cutscene",
+          "port"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/dc1-sync — port/src/gfx",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/dc1-sync/port/src/gfx",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/dc1-sync",
+          "port/src/gfx"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/inventory-screen-2026-10-13 — ps2",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/inventory-screen-2026-10-13/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/inventory-screen-2026-10-13",
+          "ps2"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/inventory-screen-2026-10-13 — tools/dc2data",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/inventory-screen-2026-10-13/tools/dc2data",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/inventory-screen-2026-10-13",
+          "tools/dc2data"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port-pr18 — ps2",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port-pr18/ps2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port-pr18",
+          "ps2"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-B1 — port/src/tests",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-B1/port/src/tests",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-B1",
+          "port/src/tests"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-R2 — tools/weaken",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-R2/tools/weaken",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-R2",
+          "tools/weaken"
+        ]
+      },
+      {
+        "name": "Jeffiest/ChronicleTwo@port/wave/port3-R3 — tools/mwccgap",
+        "url": "https://github.com/Jeffiest/ChronicleTwo/tree/port/wave/port3-R3/tools/mwccgap",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Jeffiest/ChronicleTwo",
+          "port/wave/port3-R3",
+          "tools/mwccgap",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
         "name": "jendo42/ps2sdk-ports@cmake_hyperlink — sdlgfx/Test/framerate",
         "url": "https://github.com/jendo42/ps2sdk-ports/tree/cmake_hyperlink/sdlgfx/Test/framerate",
         "keywords": [
@@ -74185,6 +74408,21 @@
         ]
       },
       {
+        "name": "MrHoss/PS2Recomp@feature/iop-emulator — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/MrHoss/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "MrHoss/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
         "name": "mrjaredbeta/Open-PS2-Loader@main — modules/ds34usb/iop",
         "url": "https://github.com/mrjaredbeta/Open-PS2-Loader/tree/main/modules/ds34usb/iop",
         "keywords": [
@@ -83286,6 +83524,21 @@
           "pepasjc/GameSync",
           "v055",
           "ps5"
+        ]
+      },
+      {
+        "name": "PeterFarber/OpenRAC@setup/windows-native — games/rac1/pal/nonmatching",
+        "url": "https://github.com/PeterFarber/OpenRAC/tree/setup/windows-native/games/rac1/pal/nonmatching",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "PeterFarber/OpenRAC",
+          "setup/windows-native",
+          "games/rac1/pal/nonmatching"
         ]
       },
       {
@@ -99560,6 +99813,36 @@
           "tguillem/libsmb2",
           "fix-segfault-destroy",
           "cmake/Modules"
+        ]
+      },
+      {
+        "name": "theclub654/ProjectCane@master — Libraries/include/glm",
+        "url": "https://github.com/theclub654/ProjectCane/tree/master/Libraries/include/glm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "theclub654/ProjectCane",
+          "master",
+          "Libraries/include/glm"
+        ]
+      },
+      {
+        "name": "theclub654/ProjectCane@master — Libraries/include/imgui/dirent",
+        "url": "https://github.com/theclub654/ProjectCane/tree/master/Libraries/include/imgui/dirent",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "theclub654/ProjectCane",
+          "master",
+          "Libraries/include/imgui/dirent"
         ]
       },
       {
