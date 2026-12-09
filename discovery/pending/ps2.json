@@ -1,16 +1,16 @@
 {
-  "repository": "Tape-Out/ps2",
+  "repository": "OpenXiRang/ps2",
   "repositoryId": "1360075905",
-  "url": "https://github.com/Tape-Out/ps2",
+  "url": "https://github.com/OpenXiRang/ps2",
   "description": "PS/2 keyboard and mouse interface",
   "score": 80,
   "evidence": [
     "PS2-specific topic",
     "repository name explicitly identifies PS2"
   ],
-  "origin": "incremental:ps2 in:name,description",
+  "origin": "incremental:topic:ps2",
   "maturity": "active-unreleased",
   "fork": null,
-  "discoveredAt": "2026-12-06T18:16:32.202Z",
-  "checkedAt": "2026-12-06T18:16:32.202Z"
+  "discoveredAt": "2026-12-08T20:52:51.158Z",
+  "checkedAt": "2026-12-08T20:52:51.158Z"
 }
