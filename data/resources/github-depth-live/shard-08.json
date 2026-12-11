@@ -77618,6 +77618,21 @@
         ]
       },
       {
+        "name": "mininxd/NetherSX2-patch@main — apk/adreno/resources/package_1",
+        "url": "https://github.com/mininxd/NetherSX2-patch/tree/main/apk/adreno/resources/package_1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "mininxd/NetherSX2-patch",
+          "main",
+          "apk/adreno/resources/package_1"
+        ]
+      },
+      {
         "name": "minjjKang/jak-project--jak1-kor-fork@kr-subtitle-trans — decompiler",
         "url": "https://github.com/minjjKang/jak-project--jak1-kor-fork/tree/kr-subtitle-trans/decompiler",
         "keywords": [
@@ -79224,6 +79239,21 @@
           "Mrlinkwii/pcsx2",
           "master",
           "3rdparty/ccc"
+        ]
+      },
+      {
+        "name": "Mrlinkwii/pcsx2@teeessst — 3rdparty/googletest/googlemock",
+        "url": "https://github.com/Mrlinkwii/pcsx2/tree/teeessst/3rdparty/googletest/googlemock",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Mrlinkwii/pcsx2",
+          "teeessst",
+          "3rdparty/googletest/googlemock"
         ]
       },
       {
@@ -102323,6 +102353,291 @@
         ]
       },
       {
+        "name": "SPD13/armsx2-steam-frame@android-override-tint — 3rdparty/rapidjson",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-override-tint/3rdparty/rapidjson",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-override-tint",
+          "3rdparty/rapidjson"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@android-override-tint — 3rdparty/simpleini",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/android-override-tint/3rdparty/simpleini",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "android-override-tint",
+          "3rdparty/simpleini"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ee-speed-2026-10 — platforms/ios/app/src/main/cpp",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ee-speed-2026-10/platforms/ios/app/src/main/cpp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ee-speed-2026-10",
+          "platforms/ios/app/src/main/cpp"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@gs-tile-renderer — 3rdparty/libretro",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/gs-tile-renderer/3rdparty/libretro",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "gs-tile-renderer",
+          "3rdparty/libretro"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@gs-tile-renderer — 3rdparty/plutovg/examples",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/gs-tile-renderer/3rdparty/plutovg/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "gs-tile-renderer",
+          "3rdparty/plutovg/examples"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@mvu-clamp-resident-bounds — 3rdparty/fast_float",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/mvu-clamp-resident-bounds/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "mvu-clamp-resident-bounds",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@mvu-clamp-resident-bounds — pcsx2-eerunner",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/mvu-clamp-resident-bounds/pcsx2-eerunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "mvu-clamp-resident-bounds",
+          "pcsx2-eerunner"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@mvu-clamp-resident-bounds — pcsx2/ps2/Iop",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/mvu-clamp-resident-bounds/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "mvu-clamp-resident-bounds",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/frontend-hooks — 3rdparty/soundtouch",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/frontend-hooks/3rdparty/soundtouch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/frontend-hooks",
+          "3rdparty/soundtouch"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/movie-deinterlace — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/movie-deinterlace/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/movie-deinterlace",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/movie-deinterlace — 3rdparty/libzip/lib",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/movie-deinterlace/3rdparty/libzip/lib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/movie-deinterlace",
+          "3rdparty/libzip/lib"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/movie-deinterlace — 3rdparty/winwil",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/movie-deinterlace/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/movie-deinterlace",
+          "3rdparty/winwil"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/volumetric-renderer — 3rdparty/cubeb",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/volumetric-renderer/3rdparty/cubeb",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/volumetric-renderer",
+          "3rdparty/cubeb"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/volumetric-renderer — 3rdparty/demangler",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/volumetric-renderer/3rdparty/demangler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/volumetric-renderer",
+          "3rdparty/demangler"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/volumetric-renderer — 3rdparty/vulkan",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/volumetric-renderer/3rdparty/vulkan",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/volumetric-renderer",
+          "3rdparty/vulkan"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@pr/volumetric-renderer — 3rdparty/winpixeventruntime",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/pr/volumetric-renderer/3rdparty/winpixeventruntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "pr/volumetric-renderer",
+          "3rdparty/winpixeventruntime"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ps2v — 3rdparty/fast_float",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ps2v/3rdparty/fast_float",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ps2v",
+          "3rdparty/fast_float"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ps2v — pcsx2-eerunner",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ps2v/pcsx2-eerunner",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ps2v",
+          "pcsx2-eerunner"
+        ]
+      },
+      {
+        "name": "SPD13/armsx2-steam-frame@ps2v — pcsx2/ps2/Iop",
+        "url": "https://github.com/SPD13/armsx2-steam-frame/tree/ps2v/pcsx2/ps2/Iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SPD13/armsx2-steam-frame",
+          "ps2v",
+          "pcsx2/ps2/Iop"
+        ]
+      },
+      {
         "name": "Spencerx/jak-project@master — lsp",
         "url": "https://github.com/Spencerx/jak-project/tree/master/lsp",
         "keywords": [
@@ -122226,6 +122541,21 @@
           "Ziemas/eegs",
           "iop-thread-display",
           "mengualp/iris_ps2_emu"
+        ]
+      },
+      {
+        "name": "mininxd/NetherSX2-patch@main — submodule: adreno-gpu-vulkan-code-sample-framework",
+        "url": "https://github.com/SnapdragonGameStudios/adreno-gpu-vulkan-code-sample-framework",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "mininxd/NetherSX2-patch",
+          "main",
+          "adreno-gpu-vulkan-code-sample-framework",
+          "https://github.com/SnapdragonGameStudios/adreno-gpu-vulkan-code-sample-framework"
         ]
       },
       {
