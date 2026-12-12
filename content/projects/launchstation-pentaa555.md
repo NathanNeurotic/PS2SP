@@ -31,7 +31,7 @@ latestRelease:
 activity:
   lastSynchronized: '2026-11-27T04:32:55.319Z'
 automation:
-  sync: true
+  sync: false
 discovery:
   method: 'incremental:ps2 in:name,description'
   confidence: 100
@@ -45,7 +45,7 @@ discovery:
   maturity: active-unreleased
 verified: false
 featured: false
-hidden: false
+hidden: true
 relationships:
   forkOf: NathanNeurotic/Launchstation
   source: NathanNeurotic/Launchstation
