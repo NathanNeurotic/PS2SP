@@ -4,7 +4,7 @@ slug: ps2-servers-snapsapnap2
 summary: >-
   Click-and-go SMB, HTTP, UDPBD & UDPFS, Retro Achievements,  LAN servers for
   PlayStation 2 Homebrew! Easy to use GUI + Edge version for routers! (Works
-  with RiptOPL, Launchstation, OPL, POPSTARTER, EMBER, NEUTRINO, NHDDL, MODULO,
+  with RiptOPL, OPL, POPSTARTER, EMBER, NEUTRINO, NHDDL, MODULO,
   and more!)
 categories:
   - networking

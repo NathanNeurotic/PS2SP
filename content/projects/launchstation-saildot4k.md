@@ -31,7 +31,7 @@ latestRelease:
 activity:
   lastSynchronized: '2026-11-28T18:58:31.943Z'
 automation:
-  sync: true
+  sync: false
   github:
     repoEtag: W/"04e4d7e613ce043fdf0bddb1729b040cbdcfe25c41c23f04e45680632cc7cd55"
     releasesEtag: W/"7cdff3df9e668ef359181be4c1700f8576497e81851152c3c80ed5c742c312bc"
@@ -47,7 +47,7 @@ discovery:
   maturity: active-unreleased
 verified: false
 featured: false
-hidden: false
+hidden: true
 relationships:
   forkOf: NathanNeurotic/Launchstation
   source: NathanNeurotic/Launchstation
