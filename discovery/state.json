@@ -558,18 +558,18 @@
           "1496693499",
           "1495664159"
         ],
-        "lastScannedAt": "2026-12-17T02:49:59.228Z"
+        "lastScannedAt": "2026-12-18T01:00:35.282Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-17T02:49:59.228Z",
-    "finishedAt": "2026-12-17T02:52:00.627Z",
+    "startedAt": "2026-12-18T01:00:35.282Z",
+    "finishedAt": "2026-12-18T01:02:49.489Z",
     "requests": 350,
     "searchRequests": 15,
-    "published": 5,
-    "queued": 2,
-    "ignored": 141,
+    "published": 4,
+    "queued": 5,
+    "ignored": 143,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -8985,7 +8985,36 @@
       "ayhamameralj/ps2-ayham-emulator-",
       "haisom/ps2-to-wii-recomp",
       "emuforge/ps2emu",
-      "dhverso/rogue-galaxy-ps2-ptbr"
+      "dhverso/rogue-galaxy-ps2-ptbr",
+      "havaianasdestruido/3dpinball-ps2",
+      "ekinbasarkomur/bevy-ps2",
+      "friedeas/dual-mode-guitar",
+      "moattic/dutyfree2000",
+      "silxyst/pcs5",
+      "afkarxyz/pcsx2-3d-ripper",
+      "haozeke/fortran-code-on-github",
+      "retro-trans/gunparade-orchestra-white-chapter",
+      "shihnaz/libsmb2",
+      "appmana/forks-pcsx2-web",
+      "anwortho/ps2",
+      "julianohomega/omegaps2store",
+      "antpln/restreet2",
+      "noah-81/rompagnons",
+      "willyalfine/shana-mod-engine",
+      "gu12lherme/twinpocket",
+      "wolf3s/aopl",
+      "beliveforever/woplay_armsx2-nx",
+      "zunzz/armsx2",
+      "tioitachinho/ben10-protetor-da-terra",
+      "moonskulleu/marvel-ultimate-alliance-android",
+      "ps2oldgamer/mymcxtra",
+      "kattlizr/pcsx2-advanced",
+      "margaale/pcsx2",
+      "bananafuzzbuddy/prism-ps3",
+      "damon-daemon/sangokushi-9-puk-ps2-english",
+      "destinity13/crystal-engine",
+      "skzezo-ksa/games-to-pkg-ps3",
+      "axc97c/open-ps2-loader"
     ]
   }
 }
