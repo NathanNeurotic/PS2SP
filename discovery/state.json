@@ -556,20 +556,22 @@
           "1495718847",
           "1436465923",
           "1496693499",
-          "1495664159"
+          "1495664159",
+          "1504086809",
+          "1504703727"
         ],
-        "lastScannedAt": "2026-12-20T01:27:27.316Z"
+        "lastScannedAt": "2026-12-21T02:41:33.582Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-20T01:27:27.316Z",
-    "finishedAt": "2026-12-20T01:29:17.583Z",
+    "startedAt": "2026-12-21T02:41:33.582Z",
+    "finishedAt": "2026-12-21T02:43:29.670Z",
     "requests": 350,
-    "searchRequests": 15,
-    "published": 7,
-    "queued": 2,
-    "ignored": 140,
+    "searchRequests": 14,
+    "published": 2,
+    "queued": 1,
+    "ignored": 148,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9096,7 +9098,45 @@
       "michel-djreke/god-hand-pc-kit",
       "beckyispresent/pal-ps2-library",
       "aguilasa/pcsx2",
-      "darel13712/pcsx2"
+      "darel13712/pcsx2",
+      "suddenlythis/endonesia-ps2-english",
+      "potatorecomp/godhand-ps2recomp",
+      "fenomp12/jumanji-ps2-recomp",
+      "rogerbytes/pcsx2",
+      "joseph-digiovanni/ps2eeas",
+      "bruder-grimm/re4_psp",
+      "matcxz/riptopl",
+      "xtigxigxidtxgx-tech/tyra",
+      "shipulink/malisx2",
+      "akiraxleb/opc2-api",
+      "projectopso/ps2-servers-f",
+      "minez400/rustedps2",
+      "nathanneurotic/caintroller",
+      "quietlyhazy/god-hand-rearmed",
+      "quietlyhazy/ico-pc",
+      "adsprojetos/mkds-ps2",
+      "work5lov/n2khl",
+      "sirrp/ps2recomp",
+      "slackjaw1431/tales-of-the-abyss-rebirth-pc",
+      "second-save/zwei-ps2-en",
+      "jmaio/armsx2",
+      "jigargajjar1812-code/fceumm-ps2",
+      "inzane84/pcsx2",
+      "to-recomp/ps2recomp",
+      "havaianasdestruido/ps2test",
+      "samurochaj-hash/rodaaroda_ps2_celular",
+      "migcar69/segarally96ps2",
+      "fett-ohart/tyrax",
+      "rabiehw1/wyvern",
+      "aleffelisberto/arkan",
+      "asociacionenprotreccion/armsx2",
+      "sneeek94/armsx2",
+      "amxcs/force-unlock-v3",
+      "mewheninamemyself/jakanddaxter-quest-vr",
+      "cardamas99/paistation",
+      "kazwtto/pcsx2",
+      "teque315/pcsx2",
+      "itzbigmega/ps2-disc-cache"
     ]
   }
 }
