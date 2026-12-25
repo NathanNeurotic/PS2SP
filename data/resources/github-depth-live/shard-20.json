@@ -7817,6 +7817,32 @@
         ]
       },
       {
+        "name": "ps2max32/neutrino — branch: compat-fixes",
+        "url": "https://github.com/ps2max32/neutrino/tree/compat-fixes",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2max32/neutrino",
+          "compat-fixes"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino — branch: uya-jp-kr",
+        "url": "https://github.com/ps2max32/neutrino/tree/uya-jp-kr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ps2max32/neutrino",
+          "uya-jp-kr"
+        ]
+      },
+      {
         "name": "PSChuze/PSBBN-Definitive-Project — branch: playonline",
         "url": "https://github.com/PSChuze/PSBBN-Definitive-Project/tree/playonline",
         "keywords": [
@@ -15196,6 +15222,36 @@
         ]
       },
       {
+        "name": "achterx/ps2@libretroization — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/achterx/ps2/tree/libretroization/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "achterx/ps2",
+          "libretroization",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "achterx/ps2@libretroization — 3rdparty/lz4",
+        "url": "https://github.com/achterx/ps2/tree/libretroization/3rdparty/lz4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "achterx/ps2",
+          "libretroization",
+          "3rdparty/lz4"
+        ]
+      },
+      {
         "name": "adamwilt/libsmb2@endianness-tests — examples",
         "url": "https://github.com/adamwilt/libsmb2/tree/endianness-tests/examples",
         "keywords": [
@@ -18845,6 +18901,21 @@
         ]
       },
       {
+        "name": "AmeerArsala/decomp.wtf@main — projects/demo-fork",
+        "url": "https://github.com/AmeerArsala/decomp.wtf/tree/main/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "AmeerArsala/decomp.wtf",
+          "main",
+          "projects/demo-fork"
+        ]
+      },
+      {
         "name": "amirsdream/HDL-Batch-installer@main — translations/catalogs",
         "url": "https://github.com/amirsdream/HDL-Batch-installer/tree/main/translations/catalogs",
         "keywords": [
@@ -21949,6 +22020,126 @@
           "atikarim2021-png/Open-PS2-Loader",
           "v1.1.z",
           "ee_core"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-decomp-contributions — tools/compiler",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-decomp-contributions/tools/compiler",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-decomp-contributions",
+          "tools/compiler"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-375b90d996db — symbol_addrs",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-375b90d996db/symbol_addrs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-375b90d996db",
+          "symbol_addrs"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-5ae7e3649312 — ports/pal-functional/tools",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-5ae7e3649312/ports/pal-functional/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-5ae7e3649312",
+          "ports/pal-functional/tools"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-83bb1bb4b00c — ports",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-83bb1bb4b00c/ports",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-83bb1bb4b00c",
+          "ports"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-96927f872c70 — toolchain",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-96927f872c70/toolchain",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-96927f872c70",
+          "toolchain"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-dcfcd1f90746 — ports/pal-functional/tools",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-dcfcd1f90746/ports/pal-functional/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-dcfcd1f90746",
+          "ports/pal-functional/tools"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-sync-e2fd139376b2 — toolchain",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-sync-e2fd139376b2/toolchain",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-sync-e2fd139376b2",
+          "toolchain"
+        ]
+      },
+      {
+        "name": "atlasbez-dot/rac2-gc-decomp@codex/rc2-upstream-20261020 — ports/pal-functional/src/game",
+        "url": "https://github.com/atlasbez-dot/rac2-gc-decomp/tree/codex/rc2-upstream-20261020/ports/pal-functional/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "atlasbez-dot/rac2-gc-decomp",
+          "codex/rc2-upstream-20261020",
+          "ports/pal-functional/src/game"
         ]
       },
       {
@@ -26127,6 +26318,36 @@
           "BSzili/libsmb2",
           "master",
           "examples"
+        ]
+      },
+      {
+        "name": "BuechlerA/halo-ps2@claude/campaign-maps-tag-inventory-0fd862 — engine/src/vu1",
+        "url": "https://github.com/BuechlerA/halo-ps2/tree/claude/campaign-maps-tag-inventory-0fd862/engine/src/vu1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BuechlerA/halo-ps2",
+          "claude/campaign-maps-tag-inventory-0fd862",
+          "engine/src/vu1"
+        ]
+      },
+      {
+        "name": "BuechlerA/halo-ps2@main — tools",
+        "url": "https://github.com/BuechlerA/halo-ps2/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BuechlerA/halo-ps2",
+          "main",
+          "tools"
         ]
       },
       {
@@ -59513,6 +59734,21 @@
         ]
       },
       {
+        "name": "iansomintac/decomp.wtf@main — src/decompnet/app/static/demo",
+        "url": "https://github.com/iansomintac/decomp.wtf/tree/main/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "iansomintac/decomp.wtf",
+          "main",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
         "name": "icnocop/libsmb2@patch-1 — lib",
         "url": "https://github.com/icnocop/libsmb2/tree/patch-1/lib",
         "keywords": [
@@ -60037,6 +60273,21 @@
           "ik-19/libsmb2",
           "master",
           "lib"
+        ]
+      },
+      {
+        "name": "IllusiveBagel/decomp.wtf@main — site/tools",
+        "url": "https://github.com/IllusiveBagel/decomp.wtf/tree/main/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "IllusiveBagel/decomp.wtf",
+          "main",
+          "site/tools"
         ]
       },
       {
@@ -72034,6 +72285,21 @@
           "katelynn620/pcsx2",
           "master",
           "3rdparty/googletest"
+        ]
+      },
+      {
+        "name": "kaueyago/decomp.wtf@main — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/kaueyago/decomp.wtf/tree/main/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kaueyago/decomp.wtf",
+          "main",
+          "src/decompnet/forks/ds_template/tools"
         ]
       },
       {
@@ -93388,6 +93654,711 @@
         ]
       },
       {
+        "name": "Nexhas28/decomp.wtf@chore/gitignore-on-main — site/tools",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/chore/gitignore-on-main/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "chore/gitignore-on-main",
+          "site/tools"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@diff-tool-output — local-tools/gclib",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/diff-tool-output/local-tools/gclib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "diff-tool-output",
+          "local-tools/gclib"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@feat/local-tools-and-okf-tools — local-tools/asm-differ",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/feat/local-tools-and-okf-tools/local-tools/asm-differ",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "feat/local-tools-and-okf-tools",
+          "local-tools/asm-differ"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@feat/local-tools-and-okf-tools — local-tools/ds-rom",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/feat/local-tools-and-okf-tools/local-tools/ds-rom",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "feat/local-tools-and-okf-tools",
+          "local-tools/ds-rom"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@feat/plan-and-gb-gbc-support — benchmarks",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/feat/plan-and-gb-gbc-support/benchmarks",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "feat/plan-and-gb-gbc-support",
+          "benchmarks"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@fix-overlay-data-reads — benchmarks",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/fix-overlay-data-reads/benchmarks",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "fix-overlay-data-reads",
+          "benchmarks"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@helper-focus — benchmarks",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/helper-focus/benchmarks",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "helper-focus",
+          "benchmarks"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@main — local-tools/ghidra-delinker",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/main/local-tools/ghidra-delinker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "main",
+          "local-tools/ghidra-delinker"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@main — local-tools/ghidra-n64-loader",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/main/local-tools/ghidra-n64-loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "main",
+          "local-tools/ghidra-n64-loader"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@main — plugins",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/main/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "main",
+          "plugins"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@model-tier-routing — local-tools/mapfile-parser",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/model-tier-routing/local-tools/mapfile-parser",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "model-tier-routing",
+          "local-tools/mapfile-parser"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@nexhas28-apply-pr-23-changes — projects/demo",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/nexhas28-apply-pr-23-changes/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "nexhas28-apply-pr-23-changes",
+          "projects/demo"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/auto-fixer-button — local-tools/findcode",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/auto-fixer-button/local-tools/findcode",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/auto-fixer-button",
+          "local-tools/findcode"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/decomp-handwritten-assembly-29f635 — benchmarks/fixtures",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/decomp-handwritten-assembly-29f635/benchmarks/fixtures",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/decomp-handwritten-assembly-29f635",
+          "benchmarks/fixtures"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/decomp-handwritten-assembly-29f635 — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/decomp-handwritten-assembly-29f635/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/decomp-handwritten-assembly-29f635",
+          "src/decompnet/forks/ds_template/tools"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/function-research-fix-buttons — local-tools/gfxdis",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/function-research-fix-buttons/local-tools/gfxdis",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/function-research-fix-buttons",
+          "local-tools/gfxdis"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/function-research-fix-buttons — projects/demo-fork/tools",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/function-research-fix-buttons/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/function-research-fix-buttons",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/investigator-button — local-tools/ghidra-nds-loader",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/investigator-button/local-tools/ghidra-nds-loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/investigator-button",
+          "local-tools/ghidra-nds-loader"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/investigator-button — site/tools",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/investigator-button/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/investigator-button",
+          "site/tools"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/mac-only — local-tools/decomp-permuter",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/mac-only/local-tools/decomp-permuter",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/mac-only",
+          "local-tools/decomp-permuter"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/nervous-galileo-d4a478 — local-tools/ido-static-recomp",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/nervous-galileo-d4a478/local-tools/ido-static-recomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/nervous-galileo-d4a478",
+          "local-tools/ido-static-recomp"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/nervous-galileo-d4a478 — src/decompnet/app",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/nervous-galileo-d4a478/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/nervous-galileo-d4a478",
+          "src/decompnet/app"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/opencode-standalone — .okf/tools",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/opencode-standalone/.okf/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/opencode-standalone",
+          ".okf/tools"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/opencode-standalone — local-tools/gba-ghidra-loader",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/opencode-standalone/local-tools/gba-ghidra-loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/opencode-standalone",
+          "local-tools/gba-ghidra-loader"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/opencode-wait-for-tools — local-tools/ghidra-delinker",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/opencode-wait-for-tools/local-tools/ghidra-delinker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/opencode-wait-for-tools",
+          "local-tools/ghidra-delinker"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/opencode-wait-for-tools — local-tools/ghidra-n64-loader",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/opencode-wait-for-tools/local-tools/ghidra-n64-loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/opencode-wait-for-tools",
+          "local-tools/ghidra-n64-loader"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/opencode-wait-for-tools — plugins",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/opencode-wait-for-tools/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/opencode-wait-for-tools",
+          "plugins"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/permuter-button — .okf/tools",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/permuter-button/.okf/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/permuter-button",
+          ".okf/tools"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/permuter-button — local-tools/gba-ghidra-loader",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/permuter-button/local-tools/gba-ghidra-loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/permuter-button",
+          "local-tools/gba-ghidra-loader"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/relaxed-satoshi-8d8f47 — local-tools/asm-processor",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/relaxed-satoshi-8d8f47/local-tools/asm-processor",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/relaxed-satoshi-8d8f47",
+          "local-tools/asm-processor"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/relaxed-satoshi-8d8f47 — local-tools/ghidra-psx-ldr",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/relaxed-satoshi-8d8f47/local-tools/ghidra-psx-ldr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/relaxed-satoshi-8d8f47",
+          "local-tools/ghidra-psx-ldr"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/relaxed-satoshi-8d8f47 — projects/demo",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/relaxed-satoshi-8d8f47/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/relaxed-satoshi-8d8f47",
+          "projects/demo"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/researcher-role-okf-0cc150 — local-tools/ido-static-recomp",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/researcher-role-okf-0cc150/local-tools/ido-static-recomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/researcher-role-okf-0cc150",
+          "local-tools/ido-static-recomp"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/researcher-role-okf-0cc150 — src/decompnet/app",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/researcher-role-okf-0cc150/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/researcher-role-okf-0cc150",
+          "src/decompnet/app"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/room-mirror-merges — local-tools/ghidra-delinker",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/room-mirror-merges/local-tools/ghidra-delinker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/room-mirror-merges",
+          "local-tools/ghidra-delinker"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/room-mirror-merges — local-tools/ghidra-n64-loader",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/room-mirror-merges/local-tools/ghidra-n64-loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/room-mirror-merges",
+          "local-tools/ghidra-n64-loader"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/room-mirror-merges — plugins",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/room-mirror-merges/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/room-mirror-merges",
+          "plugins"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/sidebar-delete-project — local-tools/ghidra-nds-loader",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/sidebar-delete-project/local-tools/ghidra-nds-loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/sidebar-delete-project",
+          "local-tools/ghidra-nds-loader"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@Nexhas28/sidebar-delete-project — site/tools",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/Nexhas28/sidebar-delete-project/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "Nexhas28/sidebar-delete-project",
+          "site/tools"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@no-helper-resume — local-tools/crunch64",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/no-helper-resume/local-tools/crunch64",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "no-helper-resume",
+          "local-tools/crunch64"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@no-helper-resume — local-tools/ghidra-gamecube-loader",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/no-helper-resume/local-tools/ghidra-gamecube-loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "no-helper-resume",
+          "local-tools/ghidra-gamecube-loader"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@permuter-finisher — local-tools/binwalk",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/permuter-finisher/local-tools/binwalk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "permuter-finisher",
+          "local-tools/binwalk"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@permuter-finisher — local-tools/keystone",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/permuter-finisher/local-tools/keystone",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "permuter-finisher",
+          "local-tools/keystone"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@room-respects-set-asides — local-tools/gclib",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/room-respects-set-asides/local-tools/gclib",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "room-respects-set-asides",
+          "local-tools/gclib"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@skills-examples — benchmarks/perf-test",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/skills-examples/benchmarks/perf-test",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "skills-examples",
+          "benchmarks/perf-test"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@tools-prebuilt — local-tools/asm-differ",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/tools-prebuilt/local-tools/asm-differ",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "tools-prebuilt",
+          "local-tools/asm-differ"
+        ]
+      },
+      {
+        "name": "Nexhas28/decomp.wtf@tools-prebuilt — local-tools/ds-rom",
+        "url": "https://github.com/Nexhas28/decomp.wtf/tree/tools-prebuilt/local-tools/ds-rom",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Nexhas28/decomp.wtf",
+          "tools-prebuilt",
+          "local-tools/ds-rom"
+        ]
+      },
+      {
         "name": "NexusChaser/tyra@develop — tutorials/06-audio",
         "url": "https://github.com/NexusChaser/tyra/tree/develop/tutorials/06-audio",
         "keywords": [
@@ -93762,6 +94733,21 @@
           "nonoche2/ico-pc",
           "main",
           "port/null"
+        ]
+      },
+      {
+        "name": "nooikko/decomp.wtf@main — site",
+        "url": "https://github.com/nooikko/decomp.wtf/tree/main/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "nooikko/decomp.wtf",
+          "main",
+          "site"
         ]
       },
       {
@@ -107258,6 +108244,143 @@
         ]
       },
       {
+        "name": "ps2max32/neutrino@bd-sector-size — ee/loader",
+        "url": "https://github.com/ps2max32/neutrino/tree/bd-sector-size/ee/loader",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "bd-sector-size",
+          "ee/loader"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@callback-fixes — lab/iop/cdseek",
+        "url": "https://github.com/ps2max32/neutrino/tree/callback-fixes/lab/iop/cdseek",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "callback-fixes",
+          "lab/iop/cdseek"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@cdbreak — iop/dev9",
+        "url": "https://github.com/ps2max32/neutrino/tree/cdbreak/iop/dev9",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "cdbreak",
+          "iop/dev9"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@cdvdman-cb-serial — iop/patch_freemem",
+        "url": "https://github.com/ps2max32/neutrino/tree/cdvdman-cb-serial/iop/patch_freemem",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "cdvdman-cb-serial",
+          "iop/patch_freemem"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@cdvdman-cb-serial — iop/smb/usmb2",
+        "url": "https://github.com/ps2max32/neutrino/tree/cdvdman-cb-serial/iop/smb/usmb2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "cdvdman-cb-serial",
+          "iop/smb/usmb2",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@cdvdman-cb-timer — iop",
+        "url": "https://github.com/ps2max32/neutrino/tree/cdvdman-cb-timer/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "cdvdman-cb-timer",
+          "iop"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@cdvdman-pathtable — iop/patch_membo",
+        "url": "https://github.com/ps2max32/neutrino/tree/cdvdman-pathtable/iop/patch_membo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "cdvdman-pathtable",
+          "iop/patch_membo"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@cdvdman-pathtable — lab/ee/cdseek",
+        "url": "https://github.com/ps2max32/neutrino/tree/cdvdman-pathtable/lab/ee/cdseek",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "cdvdman-pathtable",
+          "lab/ee/cdseek"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@cdvdman-pathtable — lab/iop",
+        "url": "https://github.com/ps2max32/neutrino/tree/cdvdman-pathtable/lab/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "cdvdman-pathtable",
+          "lab/iop"
+        ]
+      },
+      {
         "name": "ps2max32/neutrino@ci — lab/cdvd",
         "url": "https://github.com/ps2max32/neutrino/tree/ci/lab/cdvd",
         "keywords": [
@@ -107270,6 +108393,192 @@
           "ps2max32/neutrino",
           "ci",
           "lab/cdvd"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@compat-212 — iop/patch_freemem",
+        "url": "https://github.com/ps2max32/neutrino/tree/compat-212/iop/patch_freemem",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "compat-212",
+          "iop/patch_freemem"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@compat-212 — iop/smb/usmb2",
+        "url": "https://github.com/ps2max32/neutrino/tree/compat-212/iop/smb/usmb2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "compat-212",
+          "iop/smb/usmb2",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@compat-fixes — ee/ee_core",
+        "url": "https://github.com/ps2max32/neutrino/tree/compat-fixes/ee/ee_core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "compat-fixes",
+          "ee/ee_core"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@driver-options — iop/cdvdman_emu",
+        "url": "https://github.com/ps2max32/neutrino/tree/driver-options/iop/cdvdman_emu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "driver-options",
+          "iop/cdvdman_emu"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@driver-options — iop/ministack",
+        "url": "https://github.com/ps2max32/neutrino/tree/driver-options/iop/ministack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "driver-options",
+          "iop/ministack"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@driver-options — iop/mmce/mmceman",
+        "url": "https://github.com/ps2max32/neutrino/tree/driver-options/iop/mmce/mmceman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "driver-options",
+          "iop/mmce/mmceman",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@dvr — iop/mx4sio",
+        "url": "https://github.com/ps2max32/neutrino/tree/dvr/iop/mx4sio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "dvr",
+          "iop/mx4sio"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@dvr — iop/udpfs",
+        "url": "https://github.com/ps2max32/neutrino/tree/dvr/iop/udpfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "dvr",
+          "iop/udpfs"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@fakemod-terminate-args — iop/cdvdman_emu",
+        "url": "https://github.com/ps2max32/neutrino/tree/fakemod-terminate-args/iop/cdvdman_emu",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "fakemod-terminate-args",
+          "iop/cdvdman_emu"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@fakemod-terminate-args — iop/ministack",
+        "url": "https://github.com/ps2max32/neutrino/tree/fakemod-terminate-args/iop/ministack",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "fakemod-terminate-args",
+          "iop/ministack"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@fakemod-terminate-args — iop/mmce/mmceman",
+        "url": "https://github.com/ps2max32/neutrino/tree/fakemod-terminate-args/iop/mmce/mmceman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "fakemod-terminate-args",
+          "iop/mmce/mmceman",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@master — ee/packer",
+        "url": "https://github.com/ps2max32/neutrino/tree/master/ee/packer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "master",
+          "ee/packer"
         ]
       },
       {
@@ -107288,6 +108597,158 @@
         ]
       },
       {
+        "name": "ps2max32/neutrino@mx4sio — iop/mx4sio",
+        "url": "https://github.com/ps2max32/neutrino/tree/mx4sio/iop/mx4sio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "mx4sio",
+          "iop/mx4sio"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@mx4sio — iop/udpfs",
+        "url": "https://github.com/ps2max32/neutrino/tree/mx4sio/iop/udpfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "mx4sio",
+          "iop/udpfs"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@net-recovery — iop/gapfill",
+        "url": "https://github.com/ps2max32/neutrino/tree/net-recovery/iop/gapfill",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "net-recovery",
+          "iop/gapfill"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@net-recovery — lab/ee",
+        "url": "https://github.com/ps2max32/neutrino/tree/net-recovery/lab/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "net-recovery",
+          "lab/ee"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@power-button — lab",
+        "url": "https://github.com/ps2max32/neutrino/tree/power-button/lab",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "power-button",
+          "lab"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@sio2hub-start — lab/iop/cdseek",
+        "url": "https://github.com/ps2max32/neutrino/tree/sio2hub-start/lab/iop/cdseek",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "sio2hub-start",
+          "lab/iop/cdseek"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@stream-eom — iop/patch_freemem",
+        "url": "https://github.com/ps2max32/neutrino/tree/stream-eom/iop/patch_freemem",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "stream-eom",
+          "iop/patch_freemem"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@stream-eom — iop/smb/usmb2",
+        "url": "https://github.com/ps2max32/neutrino/tree/stream-eom/iop/smb/usmb2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "stream-eom",
+          "iop/smb/usmb2",
+          "gitlink",
+          "submodule"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@stream-rewrite — lab/iop/cdseek",
+        "url": "https://github.com/ps2max32/neutrino/tree/stream-rewrite/lab/iop/cdseek",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "stream-rewrite",
+          "lab/iop/cdseek"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@uya-jp-kr — ee/ee_core",
+        "url": "https://github.com/ps2max32/neutrino/tree/uya-jp-kr/ee/ee_core",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "uya-jp-kr",
+          "ee/ee_core"
+        ]
+      },
+      {
         "name": "ps2max32/neutrino@v1.6.z — iop/gapfill",
         "url": "https://github.com/ps2max32/neutrino/tree/v1.6.z/iop/gapfill",
         "keywords": [
@@ -107300,6 +108761,51 @@
           "ps2max32/neutrino",
           "v1.6.z",
           "iop/gapfill"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@vmode-region — iop/cdvdfsv",
+        "url": "https://github.com/ps2max32/neutrino/tree/vmode-region/iop/cdvdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "vmode-region",
+          "iop/cdvdfsv"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@vmode-region — iop/cdvdman_esr2",
+        "url": "https://github.com/ps2max32/neutrino/tree/vmode-region/iop/cdvdman_esr2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "vmode-region",
+          "iop/cdvdman_esr2"
+        ]
+      },
+      {
+        "name": "ps2max32/neutrino@vmode-region — iop/fhi_bd",
+        "url": "https://github.com/ps2max32/neutrino/tree/vmode-region/iop/fhi_bd",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2max32/neutrino",
+          "vmode-region",
+          "iop/fhi_bd"
         ]
       },
       {
@@ -132809,6 +134315,36 @@
         ]
       },
       {
+        "name": "valenvivaldi/decomp.wtf@macos-ps2-gba-improve — projects/demo",
+        "url": "https://github.com/valenvivaldi/decomp.wtf/tree/macos-ps2-gba-improve/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "valenvivaldi/decomp.wtf",
+          "macos-ps2-gba-improve",
+          "projects/demo"
+        ]
+      },
+      {
+        "name": "valenvivaldi/decomp.wtf@main — projects/demo",
+        "url": "https://github.com/valenvivaldi/decomp.wtf/tree/main/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "valenvivaldi/decomp.wtf",
+          "main",
+          "projects/demo"
+        ]
+      },
+      {
         "name": "vampirecat35/pcsx2@master — 3rdparty/googletest",
         "url": "https://github.com/vampirecat35/pcsx2/tree/master/3rdparty/googletest",
         "keywords": [
@@ -140961,6 +142497,70 @@
     "description": "Git submodules discovered inside PS2 repositories and their branches, including cross-host dependencies and repositories nested inside repositories.",
     "links": [
       {
+        "name": "achterx/ps2@libretroization — submodule: pcsx2/GS/parallel-gs",
+        "url": "https://github.com/Arntzen-Software/parallel-gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "DiscoStarslayer/pcsx2-reliquary",
+          "feature/arcade-io",
+          "pcsx2/GS/parallel-gs",
+          "https://github.com/Arntzen-Software/parallel-gs.git",
+          "feature/chd-hdd",
+          "feature/cue-file-support",
+          "feature/deadlocked-shadows",
+          "feature/radioo-fork-sync",
+          "fix/socket-tcp-recovery",
+          "fix/utility-disk-1.0",
+          "maekawa-mugi/pcsx2-basement",
+          "main",
+          "adlt3ch/ps2",
+          "libretroization",
+          "https://github.com/Arntzen-Software/parallel-gs",
+          "aStenciledBee/ps2",
+          "BloodotakuZ/Lrps2-Lockstep",
+          "bozothegeek/ps2",
+          "bslenul/ps2",
+          "fix-sw-with-vk",
+          "codingncaffeine/ps2",
+          "ee-on-libretro-thread",
+          "higher-samplerate",
+          "parallel-gs",
+          "refactor-branch",
+          "crazyqk2019/libretro-pcsx2",
+          "DocMAX/ps2",
+          "fix-cso-crash",
+          "EboChain/pcsx2-libretro",
+          "hunterk/ps2",
+          "patch-1",
+          "jeapostrophe/ps2",
+          "lazepeda01/ps2",
+          "M4tth4ck333/ps2",
+          "parkerlreed/ps2",
+          "pstef/ps2",
+          "rubin55/libretro-lrps2",
+          "ryanmilvenan/ps2",
+          "feat/multitap-support",
+          "SachaDev34FR/ps2",
+          "spluto-dot/LRPS2",
+          "sysfce2/libretro-ps2",
+          "warmenhoven/ps2",
+          "AITUS95/pcsx2-reliquary",
+          "fix/marvel-nemesis-communication-boundaries",
+          "StillPlay2/pcsx2-full1",
+          "fix/dev9-smap-tx-requests",
+          "fix/ee-ram-icache-timing",
+          "fix/gs-playonline-background",
+          "jcsix694/def-jam-vendetta-recomp",
+          "master",
+          "third_party/parallel-gs",
+          "achterx/ps2"
+        ]
+      },
+      {
         "name": "Anonymous941/tonyhax@master-1 — submodule: crosstool-ng",
         "url": "https://github.com/crosstool-ng/crosstool-ng",
         "keywords": [
@@ -141067,69 +142667,6 @@
           "experiment/seven-mappers-vn210-jy-downclock",
           "experiment/seven-mappers-vn214-release-candidate",
           "experiment/seven-mappers-vn216-consolidated"
-        ]
-      },
-      {
-        "name": "jcsix694/def-jam-vendetta-recomp@master — submodule: third_party/parallel-gs",
-        "url": "https://github.com/Arntzen-Software/parallel-gs",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "DiscoStarslayer/pcsx2-reliquary",
-          "feature/arcade-io",
-          "pcsx2/GS/parallel-gs",
-          "https://github.com/Arntzen-Software/parallel-gs.git",
-          "feature/chd-hdd",
-          "feature/cue-file-support",
-          "feature/deadlocked-shadows",
-          "feature/radioo-fork-sync",
-          "fix/socket-tcp-recovery",
-          "fix/utility-disk-1.0",
-          "maekawa-mugi/pcsx2-basement",
-          "main",
-          "adlt3ch/ps2",
-          "libretroization",
-          "https://github.com/Arntzen-Software/parallel-gs",
-          "aStenciledBee/ps2",
-          "BloodotakuZ/Lrps2-Lockstep",
-          "bozothegeek/ps2",
-          "bslenul/ps2",
-          "fix-sw-with-vk",
-          "codingncaffeine/ps2",
-          "ee-on-libretro-thread",
-          "higher-samplerate",
-          "parallel-gs",
-          "refactor-branch",
-          "crazyqk2019/libretro-pcsx2",
-          "DocMAX/ps2",
-          "fix-cso-crash",
-          "EboChain/pcsx2-libretro",
-          "hunterk/ps2",
-          "patch-1",
-          "jeapostrophe/ps2",
-          "lazepeda01/ps2",
-          "M4tth4ck333/ps2",
-          "parkerlreed/ps2",
-          "pstef/ps2",
-          "rubin55/libretro-lrps2",
-          "ryanmilvenan/ps2",
-          "feat/multitap-support",
-          "SachaDev34FR/ps2",
-          "spluto-dot/LRPS2",
-          "sysfce2/libretro-ps2",
-          "warmenhoven/ps2",
-          "AITUS95/pcsx2-reliquary",
-          "fix/marvel-nemesis-communication-boundaries",
-          "StillPlay2/pcsx2-full1",
-          "fix/dev9-smap-tx-requests",
-          "fix/ee-ram-icache-timing",
-          "fix/gs-playonline-background",
-          "jcsix694/def-jam-vendetta-recomp",
-          "master",
-          "third_party/parallel-gs"
         ]
       },
       {
