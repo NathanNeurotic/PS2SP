@@ -24889,6 +24889,21 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf@version-bump-0.10.7 — projects/demo",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/version-bump-0.10.7/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "version-bump-0.10.7",
+          "projects/demo"
+        ]
+      },
+      {
         "name": "Br4k2n/TyraTCPIP-implementation@master — demo/src/states/game",
         "url": "https://github.com/Br4k2n/TyraTCPIP-implementation/tree/master/demo/src/states/game",
         "keywords": [
@@ -55116,6 +55131,36 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-global-pif-matches — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-global-pif-matches/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-global-pif-matches",
+          "src/game"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-instance-audit — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-instance-audit/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-instance-audit",
+          "src/game"
+        ]
+      },
+      {
         "name": "gioan777/Open-PS2-Loader@master — modules/ds34usb/ee",
         "url": "https://github.com/gioan777/Open-PS2-Loader/tree/master/modules/ds34usb/ee",
         "keywords": [
@@ -72451,6 +72496,21 @@
           "katelynn620/pcsx2",
           "master",
           "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "kattimasen-ops/decomp_wots2-port-test@master — tools",
+        "url": "https://github.com/kattimasen-ops/decomp_wots2-port-test/tree/master/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kattimasen-ops/decomp_wots2-port-test",
+          "master",
+          "tools"
         ]
       },
       {
@@ -107353,6 +107413,21 @@
           "ps2homebrew/pgen",
           "test",
           "iop/usbhdfsd"
+        ]
+      },
+      {
+        "name": "ps2homebrew/PS2Ident@add-license — romdrv",
+        "url": "https://github.com/ps2homebrew/PS2Ident/tree/add-license/romdrv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/PS2Ident",
+          "add-license",
+          "romdrv"
         ]
       },
       {

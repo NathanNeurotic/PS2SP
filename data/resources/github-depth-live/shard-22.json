@@ -7921,6 +7921,19 @@
         ]
       },
       {
+        "name": "SirBraga/ps2-native-gs — branch: main",
+        "url": "https://github.com/SirBraga/ps2-native-gs/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SirBraga/ps2-native-gs",
+          "main"
+        ]
+      },
+      {
         "name": "slevengood/libsmb2 — branch: builtin-ntlmssp",
         "url": "https://github.com/slevengood/libsmb2/tree/builtin-ntlmssp",
         "keywords": [
@@ -24605,6 +24618,36 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf@version-bump-0.10.7 — projects/demo-fork/tools",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/version-bump-0.10.7/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "version-bump-0.10.7",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@wt/t_414f00e1 — projects/demo-fork",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/wt/t_414f00e1/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "wt/t_414f00e1",
+          "projects/demo-fork"
+        ]
+      },
+      {
         "name": "brad-richardson/parallel-gs@aa1-rewrite — dump",
         "url": "https://github.com/brad-richardson/parallel-gs/tree/aa1-rewrite/dump",
         "keywords": [
@@ -25264,6 +25307,21 @@
           "brenoribeiroarco/AthenaEnv",
           "main",
           "src/quickjs"
+        ]
+      },
+      {
+        "name": "briightcore/decomp.wtf@main — projects/demo-fork",
+        "url": "https://github.com/briightcore/decomp.wtf/tree/main/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "briightcore/decomp.wtf",
+          "main",
+          "projects/demo-fork"
         ]
       },
       {
@@ -55380,6 +55438,36 @@
           "GhostCoder6969/wrench",
           "fix-docs-spelling",
           "src"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-wad-audit-clean — src/libgcc",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit-clean/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit-clean",
+          "src/libgcc"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-wad-audit-clean — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit-clean/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit-clean",
+          "src/libm"
         ]
       },
       {

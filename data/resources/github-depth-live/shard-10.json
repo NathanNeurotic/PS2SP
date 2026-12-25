@@ -3436,6 +3436,32 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-pif-textures",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-pif-textures",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-pif-textures"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-wad-audit",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit"
+        ]
+      },
+      {
         "name": "glampert/quake-ps2 — branch: main",
         "url": "https://github.com/glampert/quake-ps2/tree/main",
         "keywords": [
@@ -13992,6 +14018,21 @@
           "3D-ICON/ps2sdk-ports",
           "master",
           "madplay"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/ps3",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/ps3",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/ps3"
         ]
       },
       {
@@ -24897,6 +24938,51 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf@methodology-guides-lemiur — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur",
+          "src/decompnet/forks/ds_template/tools"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@version-bump-0.10.7 — site/tools",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/version-bump-0.10.7/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "version-bump-0.10.7",
+          "site/tools"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@wt/t_414f00e1 — site",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/wt/t_414f00e1/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "wt/t_414f00e1",
+          "site"
+        ]
+      },
+      {
         "name": "brad-richardson/parallel-gs@vram-copy-rewrite — sandbox",
         "url": "https://github.com/brad-richardson/parallel-gs/tree/vram-copy-rewrite/sandbox",
         "keywords": [
@@ -25691,6 +25777,21 @@
           "brenoribeiroarco/AthenaEnv",
           "main",
           "native_module_template"
+        ]
+      },
+      {
+        "name": "briightcore/decomp.wtf@main — site",
+        "url": "https://github.com/briightcore/decomp.wtf/tree/main/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "briightcore/decomp.wtf",
+          "main",
+          "site"
         ]
       },
       {
@@ -56657,6 +56758,66 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-pif-textures — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-pif-textures/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-pif-textures",
+          "src/libm"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-position-correlation — tools",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-position-correlation/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-position-correlation",
+          "tools"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-wad-audit — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit",
+          "src/libm"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@main — native",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/main/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "main",
+          "native"
+        ]
+      },
+      {
         "name": "gioan777/Open-PS2-Loader@master — labs/genvmclab",
         "url": "https://github.com/gioan777/Open-PS2-Loader/tree/master/labs/genvmclab",
         "keywords": [
@@ -75334,6 +75495,21 @@
           "kingnobody8/ps2sdk-ports",
           "master",
           "sdlmixer/src"
+        ]
+      },
+      {
+        "name": "kira-502/dotr-decomp@module-decomp — src/sdk",
+        "url": "https://github.com/kira-502/dotr-decomp/tree/module-decomp/src/sdk",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kira-502/dotr-decomp",
+          "module-decomp",
+          "src/sdk"
         ]
       },
       {
@@ -142821,22 +142997,7 @@
         ]
       },
       {
-        "name": "Purplesmaug96/Butterscotch@x360-xdk — submodule: vendor/Atg",
-        "url": "https://github.com/Purplesmaug96/Atg",
-        "keywords": [
-          "PS2",
-          "PlayStation 2",
-          "GitHub",
-          "submodule",
-          "nested repository",
-          "Purplesmaug96/Butterscotch",
-          "x360-xdk",
-          "vendor/Atg",
-          "https://github.com/Purplesmaug96/Atg.git"
-        ]
-      },
-      {
-        "name": "SolomLorr/PS2---pfsshell@master — submodule: external/meson_toolchains",
+        "name": "ps2homebrew/pfsshell@master — submodule: external/meson_toolchains",
         "url": "https://github.com/uyjulian/meson_toolchains",
         "keywords": [
           "PS2",
@@ -142879,6 +143040,21 @@
           "pfsfuse-dokany",
           "phy1um/pfsshell",
           "SolomLorr/PS2---pfsshell"
+        ]
+      },
+      {
+        "name": "Purplesmaug96/Butterscotch@x360-xdk — submodule: vendor/Atg",
+        "url": "https://github.com/Purplesmaug96/Atg",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "submodule",
+          "nested repository",
+          "Purplesmaug96/Butterscotch",
+          "x360-xdk",
+          "vendor/Atg",
+          "https://github.com/Purplesmaug96/Atg.git"
         ]
       },
       {

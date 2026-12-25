@@ -3306,6 +3306,32 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-global-pif-matches",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-global-pif-matches",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-global-pif-matches"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-instance-audit",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-instance-audit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-instance-audit"
+        ]
+      },
+      {
         "name": "GinBunBun/Fceumm-PS2 — branch: master",
         "url": "https://github.com/GinBunBun/Fceumm-PS2/tree/master",
         "keywords": [
@@ -9897,6 +9923,19 @@
         ]
       },
       {
+        "name": "ziggythehamster/PS2-OPL-CFG-Database — branch: master",
+        "url": "https://github.com/ziggythehamster/PS2-OPL-CFG-Database/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "ziggythehamster/PS2-OPL-CFG-Database",
+          "master"
+        ]
+      },
+      {
         "name": "ZjW1nd/libsmb2 — branch: ps2-neutrino",
         "url": "https://github.com/ZjW1nd/libsmb2/tree/ps2-neutrino",
         "keywords": [
@@ -10152,6 +10191,21 @@
           "1247847495/PS2-Launcher",
           "main",
           "modules/network/nbns"
+        ]
+      },
+      {
+        "name": "1247847495/ps2-packer@master — stub/lzma",
+        "url": "https://github.com/1247847495/ps2-packer/tree/master/stub/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2-packer",
+          "master",
+          "stub/lzma"
         ]
       },
       {
@@ -15076,6 +15130,36 @@
           "thirdparty/toml11",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "aisloppytoppy/decomp.wtf@main — projects/demo-fork/tools",
+        "url": "https://github.com/aisloppytoppy/decomp.wtf/tree/main/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aisloppytoppy/decomp.wtf",
+          "main",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
+        "name": "aisloppytoppy/decomp.wtf@main — site",
+        "url": "https://github.com/aisloppytoppy/decomp.wtf/tree/main/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aisloppytoppy/decomp.wtf",
+          "main",
+          "site"
         ]
       },
       {
@@ -24848,6 +24932,21 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf@wt/t_414f00e1 — src/decompnet/app",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/wt/t_414f00e1/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "wt/t_414f00e1",
+          "src/decompnet/app"
+        ]
+      },
+      {
         "name": "Br4k2n/TyraTCPIP-implementation@master — engine",
         "url": "https://github.com/Br4k2n/TyraTCPIP-implementation/tree/master/engine",
         "keywords": [
@@ -25612,6 +25711,21 @@
           "brenoribeiroarco/AthenaEnv",
           "main",
           "iop_modules/ds34usb/iop"
+        ]
+      },
+      {
+        "name": "briightcore/decomp.wtf@main — src/decompnet/app",
+        "url": "https://github.com/briightcore/decomp.wtf/tree/main/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "briightcore/decomp.wtf",
+          "main",
+          "src/decompnet/app"
         ]
       },
       {
@@ -54978,6 +55092,51 @@
           "GhostCoder6969/wrench",
           "master",
           "thirdparty"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-9228-viewer-tool-20261013 — tools",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-9228-viewer-tool-20261013/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-9228-viewer-tool-20261013",
+          "tools"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-collision-preview — tools",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-collision-preview/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-collision-preview",
+          "tools"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-gltf-axis-fix — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-gltf-axis-fix/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-gltf-axis-fix",
+          "src/game"
         ]
       },
       {
@@ -124382,6 +124541,21 @@
           "szczuru/wacki",
           "port/ns-switch",
           "android/app"
+        ]
+      },
+      {
+        "name": "t0mg/PS2-OPL-CFG-Database@patch-1 — scripts",
+        "url": "https://github.com/t0mg/PS2-OPL-CFG-Database/tree/patch-1/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "t0mg/PS2-OPL-CFG-Database",
+          "patch-1",
+          "scripts"
         ]
       },
       {

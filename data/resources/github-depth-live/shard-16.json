@@ -3644,6 +3644,19 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-nested-position-correlation",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-nested-position-correlation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-nested-position-correlation"
+        ]
+      },
+      {
         "name": "gioan777/ps2sdk — branch: master",
         "url": "https://github.com/gioan777/ps2sdk/tree/master",
         "keywords": [
@@ -4281,6 +4294,19 @@
         ]
       },
       {
+        "name": "israpps/PS2-OPL-CFG-Database — branch: master",
+        "url": "https://github.com/israpps/PS2-OPL-CFG-Database/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "israpps/PS2-OPL-CFG-Database",
+          "master"
+        ]
+      },
+      {
         "name": "israpps/romman — branch: windowsfix",
         "url": "https://github.com/israpps/romman/tree/windowsfix",
         "keywords": [
@@ -4798,6 +4824,19 @@
           "repository",
           "karthikeyann954-tech/Open-PS2-Loader",
           "master_old"
+        ]
+      },
+      {
+        "name": "kattimasen-ops/decomp_wots2-port-test — branch: kattimasen-ops-patch-1",
+        "url": "https://github.com/kattimasen-ops/decomp_wots2-port-test/tree/kattimasen-ops-patch-1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "kattimasen-ops/decomp_wots2-port-test",
+          "kattimasen-ops-patch-1"
         ]
       },
       {
@@ -13979,6 +14018,51 @@
           "tools/m2c",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/3ds",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/3ds",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/3ds"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/dreamcast",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/dreamcast",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/dreamcast"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/switch",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/switch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/switch"
         ]
       },
       {
@@ -24635,6 +24719,36 @@
           "BorisVanin/libsmb2",
           "tst",
           "examples/picow"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@main — plugins",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/main/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "main",
+          "plugins"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@methodology-guides-lemiur — projects/demo-fork/tools",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur",
+          "projects/demo-fork/tools"
         ]
       },
       {
@@ -54342,6 +54456,81 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-nested-boundaries — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-nested-boundaries/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-nested-boundaries",
+          "src/game"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-position-correlation — native",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-position-correlation/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-position-correlation",
+          "native"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-sky-render-20261013 — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-sky-render-20261013/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-sky-render-20261013",
+          "src/libm"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-wad-audit-update — tools",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit-update/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit-update",
+          "tools"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@main — src/libgcc",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/main/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "main",
+          "src/libgcc"
+        ]
+      },
+      {
         "name": "gioan777/Open-PS2-Loader@master — pc/genvmc",
         "url": "https://github.com/gioan777/Open-PS2-Loader/tree/master/pc/genvmc",
         "keywords": [
@@ -73114,6 +73303,21 @@
           "kingnobody8/ps2sdk",
           "master",
           "ee/libcglue/samples"
+        ]
+      },
+      {
+        "name": "kira-502/dotr-decomp@module-decomp — src/game",
+        "url": "https://github.com/kira-502/dotr-decomp/tree/module-decomp/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kira-502/dotr-decomp",
+          "module-decomp",
+          "src/game"
         ]
       },
       {

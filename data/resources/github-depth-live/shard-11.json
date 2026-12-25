@@ -3267,6 +3267,32 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-all-placement-audit",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-all-placement-audit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-all-placement-audit"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-launcher-deps-20261013",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-launcher-deps-20261013",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-launcher-deps-20261013"
+        ]
+      },
+      {
         "name": "gnaomo/neutrino — branch: ci",
         "url": "https://github.com/gnaomo/neutrino/tree/ci",
         "keywords": [
@@ -13715,6 +13741,36 @@
           "3sx-testing/3s-decomp",
           "main",
           "tools"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/ps4",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/ps4",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/ps4"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/wii",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/wii",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/wii"
         ]
       },
       {
@@ -25850,6 +25906,36 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf@main — site",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/main/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "main",
+          "site"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@version-bump-0.10.7 — plugins",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/version-bump-0.10.7/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "version-bump-0.10.7",
+          "plugins"
+        ]
+      },
+      {
         "name": "Br4k2n/TyraTCPIP-implementation@master — engine/src/loaders",
         "url": "https://github.com/Br4k2n/TyraTCPIP-implementation/tree/master/engine/src/loaders",
         "keywords": [
@@ -26569,6 +26655,21 @@
           "braito4/ico-pc",
           "codex/remastered-display",
           "android/app"
+        ]
+      },
+      {
+        "name": "brayanspagnol/ps2-web@ui-settings — games",
+        "url": "https://github.com/brayanspagnol/ps2-web/tree/ui-settings/games",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "brayanspagnol/ps2-web",
+          "ui-settings",
+          "games"
         ]
       },
       {
@@ -55549,6 +55650,21 @@
           "gh-fork-dump/Open-PS2-Loader",
           "master",
           "modules/hdd/xhdd"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-gltf-axis-fix — native",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-gltf-axis-fix/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-gltf-axis-fix",
+          "native"
         ]
       },
       {
@@ -124558,6 +124674,21 @@
         ]
       },
       {
+        "name": "t0mg/PS2-OPL-CFG-Database@master — scripts",
+        "url": "https://github.com/t0mg/PS2-OPL-CFG-Database/tree/master/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "t0mg/PS2-OPL-CFG-Database",
+          "master",
+          "scripts"
+        ]
+      },
+      {
         "name": "talafhas/ARMSX2@dynamic-ee-cyclerate — 3rdparty/discord-rpc",
         "url": "https://github.com/talafhas/ARMSX2/tree/dynamic-ee-cyclerate/3rdparty/discord-rpc",
         "keywords": [
@@ -125277,6 +125408,21 @@
           "thatsprettygood/PSBBN-Definitive-Project",
           "release-v2.11",
           "assets/neutrino"
+        ]
+      },
+      {
+        "name": "Thecat1080/PS2-OPL-CFG-Database@master — scripts",
+        "url": "https://github.com/Thecat1080/PS2-OPL-CFG-Database/tree/master/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Thecat1080/PS2-OPL-CFG-Database",
+          "master",
+          "scripts"
         ]
       },
       {

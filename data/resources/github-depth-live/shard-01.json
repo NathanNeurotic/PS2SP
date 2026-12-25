@@ -329,6 +329,19 @@
         ]
       },
       {
+        "name": "aisloppytoppy/decomp.wtf — branch: main",
+        "url": "https://github.com/aisloppytoppy/decomp.wtf/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "aisloppytoppy/decomp.wtf",
+          "main"
+        ]
+      },
+      {
         "name": "AKuHAK/binutils-gdb — branch: binutils-2_27-branch",
         "url": "https://github.com/AKuHAK/binutils-gdb/tree/binutils-2_27-branch",
         "keywords": [
@@ -13560,6 +13573,36 @@
         ]
       },
       {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/atari_st",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/atari_st",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/atari_st"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/ios",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/ios",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/ios"
+        ]
+      },
+      {
         "name": "76716C86/libsmb2@master — cmake/Modules",
         "url": "https://github.com/76716C86/libsmb2/tree/master/cmake/Modules",
         "keywords": [
@@ -25301,6 +25344,36 @@
           "BorisVanin/libsmb2",
           "yaml",
           "lib"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@methodology-guides-lemiur — plugins",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur",
+          "plugins"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@wt/t_414f00e1 — docker",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/wt/t_414f00e1/docker",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "wt/t_414f00e1",
+          "docker"
         ]
       },
       {
@@ -55836,6 +55909,81 @@
           "GhostCoder6969/wrench",
           "master",
           "src/cppparser"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-9207-direct-layout-20261013 — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-9207-direct-layout-20261013/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-9207-direct-layout-20261013",
+          "src/game"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-9228-research-20261013 — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-9228-research-20261013/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-9228-research-20261013",
+          "src/game"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-9228-viewer-tool-20261013 — native",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-9228-viewer-tool-20261013/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-9228-viewer-tool-20261013",
+          "native"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-collision-preview — native",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-collision-preview/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-collision-preview",
+          "native"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-nested-position-correlation-followup — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-nested-position-correlation-followup/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-nested-position-correlation-followup",
+          "src/game"
         ]
       },
       {
@@ -118708,6 +118856,21 @@
           "siramok/ARMSX2",
           "master",
           "3rdparty/libretro"
+        ]
+      },
+      {
+        "name": "SirBraga/ps2-native-gs@main — include/runtime/gs",
+        "url": "https://github.com/SirBraga/ps2-native-gs/tree/main/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SirBraga/ps2-native-gs",
+          "main",
+          "include/runtime/gs"
         ]
       },
       {

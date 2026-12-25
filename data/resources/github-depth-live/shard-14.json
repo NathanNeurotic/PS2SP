@@ -3553,6 +3553,19 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-position-correlation",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-position-correlation",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-position-correlation"
+        ]
+      },
+      {
         "name": "glitchfox/libsmb2 — branch: ioctl",
         "url": "https://github.com/glitchfox/libsmb2/tree/ioctl",
         "keywords": [
@@ -13648,6 +13661,36 @@
           "3sx-testing/3s-decomp",
           "main",
           "include/cri/ee"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/gc",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/gc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/gc"
+        ]
+      },
+      {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/vita",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/vita",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/vita"
         ]
       },
       {
@@ -24851,6 +24894,36 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf@version-bump-0.10.7 — site",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/version-bump-0.10.7/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "version-bump-0.10.7",
+          "site"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@wt/t_414f00e1 — src/decompnet/app/static/demo",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/wt/t_414f00e1/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "wt/t_414f00e1",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
         "name": "brad-richardson/parallel-gs@hier-binning — gs",
         "url": "https://github.com/brad-richardson/parallel-gs/tree/hier-binning/gs",
         "keywords": [
@@ -25703,6 +25776,21 @@
           "brenoribeiroarco/AthenaEnv",
           "main",
           "iop_modules/ds34usb"
+        ]
+      },
+      {
+        "name": "briightcore/decomp.wtf@main — src/decompnet/app/static/demo",
+        "url": "https://github.com/briightcore/decomp.wtf/tree/main/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "briightcore/decomp.wtf",
+          "main",
+          "src/decompnet/app/static/demo"
         ]
       },
       {
@@ -74706,6 +74794,36 @@
         ]
       },
       {
+        "name": "kira-502/dotr-decomp@module-decomp-hard — src/game",
+        "url": "https://github.com/kira-502/dotr-decomp/tree/module-decomp-hard/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kira-502/dotr-decomp",
+          "module-decomp-hard",
+          "src/game"
+        ]
+      },
+      {
+        "name": "kira-502/dotr-decomp@module-decomp-hard — tools",
+        "url": "https://github.com/kira-502/dotr-decomp/tree/module-decomp-hard/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kira-502/dotr-decomp",
+          "module-decomp-hard",
+          "tools"
+        ]
+      },
+      {
         "name": "KnoxKontor-Network/OPL-PS2-XBOX360input@master — modules/iopcore/patches/iremsndpatch",
         "url": "https://github.com/KnoxKontor-Network/OPL-PS2-XBOX360input/tree/master/modules/iopcore/patches/iremsndpatch",
         "keywords": [
@@ -108009,6 +108127,21 @@
         ]
       },
       {
+        "name": "ps2homebrew/PS2Ident@add-license — sysman",
+        "url": "https://github.com/ps2homebrew/PS2Ident/tree/add-license/sysman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ps2homebrew/PS2Ident",
+          "add-license",
+          "sysman"
+        ]
+      },
+      {
         "name": "ps2homebrew/SMS@master — iop/SMSPWROFF",
         "url": "https://github.com/ps2homebrew/SMS/tree/master/iop/SMSPWROFF",
         "keywords": [
@@ -139797,6 +139930,21 @@
           "Ziemas/sly1",
           "split989",
           "disc"
+        ]
+      },
+      {
+        "name": "ziggythehamster/PS2-OPL-CFG-Database@master — scripts",
+        "url": "https://github.com/ziggythehamster/PS2-OPL-CFG-Database/tree/master/scripts",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ziggythehamster/PS2-OPL-CFG-Database",
+          "master",
+          "scripts"
         ]
       },
       {

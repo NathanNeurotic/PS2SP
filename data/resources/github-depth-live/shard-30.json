@@ -1018,6 +1018,19 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf — branch: methodology-guides-lemiur",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur"
+        ]
+      },
+      {
         "name": "brad0/libsmb2 — branch: master",
         "url": "https://github.com/brad0/libsmb2/tree/master",
         "keywords": [
@@ -3290,6 +3303,19 @@
           "repository",
           "GDX-X/Universal-PS-X-Serial-ID",
           "main"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: codex/dreadzone-wad-audit-clean",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit-clean",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit-clean"
         ]
       },
       {
@@ -25410,6 +25436,21 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf@wt/t_414f00e1 — site/tools",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/wt/t_414f00e1/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "wt/t_414f00e1",
+          "site/tools"
+        ]
+      },
+      {
         "name": "brad-richardson/parallel-gs@iir — dump",
         "url": "https://github.com/brad-richardson/parallel-gs/tree/iir/dump",
         "keywords": [
@@ -26172,6 +26213,21 @@
           "bralynnb/pcsx2",
           "master",
           "common"
+        ]
+      },
+      {
+        "name": "briightcore/decomp.wtf@main — site/tools",
+        "url": "https://github.com/briightcore/decomp.wtf/tree/main/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "briightcore/decomp.wtf",
+          "main",
+          "site/tools"
         ]
       },
       {
@@ -56397,6 +56453,81 @@
           "thirdparty/glfw",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-pif-textures — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-pif-textures/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-pif-textures",
+          "src/game"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-pif-textures — tools",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-pif-textures/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-pif-textures",
+          "tools"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-sky-render-20261013 — native",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-sky-render-20261013/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-sky-render-20261013",
+          "native"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-wad-audit — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit",
+          "src/game"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-wad-audit — tools",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit",
+          "tools"
         ]
       },
       {

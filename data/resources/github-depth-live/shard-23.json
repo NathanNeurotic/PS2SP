@@ -1135,6 +1135,19 @@
         ]
       },
       {
+        "name": "brayanspagnol/ps2-web — branch: ui-settings",
+        "url": "https://github.com/brayanspagnol/ps2-web/tree/ui-settings",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "brayanspagnol/ps2-web",
+          "ui-settings"
+        ]
+      },
+      {
         "name": "brkzlr/Open-PS2-Loader — branch: master",
         "url": "https://github.com/brkzlr/Open-PS2-Loader/tree/master",
         "keywords": [
@@ -13890,6 +13903,21 @@
         ]
       },
       {
+        "name": "4gwyh4y9w2-dev/ClassiCube@master — misc/psp",
+        "url": "https://github.com/4gwyh4y9w2-dev/ClassiCube/tree/master/misc/psp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "4gwyh4y9w2-dev/ClassiCube",
+          "master",
+          "misc/psp"
+        ]
+      },
+      {
         "name": "545u/sly1@545u-dev — include/sdk",
         "url": "https://github.com/545u/sly1/tree/545u-dev/include/sdk",
         "keywords": [
@@ -25755,6 +25783,36 @@
           "3rdparty/rapidyaml/rapidyaml",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@main — projects/demo-fork",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/main/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "main",
+          "projects/demo-fork"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@methodology-guides-lemiur — src/decompnet/app",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur",
+          "src/decompnet/app"
         ]
       },
       {
@@ -56742,6 +56800,36 @@
           "GhostCoder6969/wrench",
           "fix-docs-spelling",
           "src/saveeditor"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-pif-texture-matches — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-pif-texture-matches/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-pif-texture-matches",
+          "src/libm"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-position-markers — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-position-markers/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-position-markers",
+          "src/libm"
         ]
       },
       {

@@ -1148,6 +1148,19 @@
         ]
       },
       {
+        "name": "bpstuder/decomp.wtf — branch: version-bump-0.10.7",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/version-bump-0.10.7",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "bpstuder/decomp.wtf",
+          "version-bump-0.10.7"
+        ]
+      },
+      {
         "name": "brad-richardson/parallel-gs — branch: ssaa-textures",
         "url": "https://github.com/brad-richardson/parallel-gs/tree/ssaa-textures",
         "keywords": [
@@ -3618,6 +3631,19 @@
         ]
       },
       {
+        "name": "GillesLabrouse/rac-deadlocked-decomp — branch: main",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "main"
+        ]
+      },
+      {
         "name": "glitchfox/libsmb2 — branch: builtin-ntlmssp",
         "url": "https://github.com/glitchfox/libsmb2/tree/builtin-ntlmssp",
         "keywords": [
@@ -5018,6 +5044,19 @@
           "branch",
           "repository",
           "KingJackSkellington/pcsx2_patches",
+          "main"
+        ]
+      },
+      {
+        "name": "kira-502/dotr-decomp — branch: main",
+        "url": "https://github.com/kira-502/dotr-decomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "kira-502/dotr-decomp",
           "main"
         ]
       },
@@ -25687,6 +25726,36 @@
           "3rdparty/vulkan-headers",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@methodology-guides-lemiur — site",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur",
+          "site"
+        ]
+      },
+      {
+        "name": "bpstuder/decomp.wtf@methodology-guides-lemiur — src/decompnet/app/static/demo",
+        "url": "https://github.com/bpstuder/decomp.wtf/tree/methodology-guides-lemiur/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "bpstuder/decomp.wtf",
+          "methodology-guides-lemiur",
+          "src/decompnet/app/static/demo"
         ]
       },
       {
@@ -56212,6 +56281,21 @@
         ]
       },
       {
+        "name": "fuzzyghosty/PS2Ident@master — usbhdfsdfsv",
+        "url": "https://github.com/fuzzyghosty/PS2Ident/tree/master/usbhdfsdfsv",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fuzzyghosty/PS2Ident",
+          "master",
+          "usbhdfsdfsv"
+        ]
+      },
+      {
         "name": "FVSCyber/FreeMcBoot-Installer@master — installer/irx/source/mctools",
         "url": "https://github.com/FVSCyber/FreeMcBoot-Installer/tree/master/installer/irx/source/mctools",
         "keywords": [
@@ -57199,6 +57283,51 @@
           "GhostCoder6969/wrench",
           "master",
           "src/instancemgr"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-nested-position-correlation — src/game",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-nested-position-correlation/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-nested-position-correlation",
+          "src/game"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-nested-position-correlation — src/libgcc",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-nested-position-correlation/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-nested-position-correlation",
+          "src/libgcc"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-sky-render-20261013 — tools",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-sky-render-20261013/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-sky-render-20261013",
+          "tools"
         ]
       },
       {
@@ -74866,6 +74995,21 @@
           "katelynn620/pcsx2",
           "master",
           "updater"
+        ]
+      },
+      {
+        "name": "kattimasen-ops/decomp_wots2-port-test@kattimasen-ops-patch-1 — src/game",
+        "url": "https://github.com/kattimasen-ops/decomp_wots2-port-test/tree/kattimasen-ops-patch-1/src/game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "kattimasen-ops/decomp_wots2-port-test",
+          "kattimasen-ops-patch-1",
+          "src/game"
         ]
       },
       {

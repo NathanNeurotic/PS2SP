@@ -914,6 +914,32 @@
         ]
       },
       {
+        "name": "BeardedKraken13/PS1-OPL-CFG-Database — branch: master",
+        "url": "https://github.com/BeardedKraken13/PS1-OPL-CFG-Database/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "BeardedKraken13/PS1-OPL-CFG-Database",
+          "master"
+        ]
+      },
+      {
+        "name": "benwithjamin/decomp.wtf — branch: main",
+        "url": "https://github.com/benwithjamin/decomp.wtf/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "benwithjamin/decomp.wtf",
+          "main"
+        ]
+      },
+      {
         "name": "BigQ517/libsmb2 — branch: sp2",
         "url": "https://github.com/BigQ517/libsmb2/tree/sp2",
         "keywords": [
@@ -5421,6 +5447,19 @@
           "branch",
           "repository",
           "MaxPepsi375/Open-PS2-Loader",
+          "master"
+        ]
+      },
+      {
+        "name": "mcoirault/PS2-OPL-CFG-Database — branch: master",
+        "url": "https://github.com/mcoirault/PS2-OPL-CFG-Database/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "mcoirault/PS2-OPL-CFG-Database",
           "master"
         ]
       },
@@ -15385,6 +15424,21 @@
           "thirdparty/cxxopts",
           "gitlink",
           "submodule"
+        ]
+      },
+      {
+        "name": "aisloppytoppy/decomp.wtf@main — projects/demo",
+        "url": "https://github.com/aisloppytoppy/decomp.wtf/tree/main/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aisloppytoppy/decomp.wtf",
+          "main",
+          "projects/demo"
         ]
       },
       {
@@ -54194,6 +54248,51 @@
           "Gigahawk/CLPS2C-Compiler",
           "fix-print",
           "Example"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-position-correlation — src/libgcc",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-position-correlation/src/libgcc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-position-correlation",
+          "src/libgcc"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-position-correlation — src/libm",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-position-correlation/src/libm",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-position-correlation",
+          "src/libm"
+        ]
+      },
+      {
+        "name": "GillesLabrouse/rac-deadlocked-decomp@codex/dreadzone-wad-audit-update — native",
+        "url": "https://github.com/GillesLabrouse/rac-deadlocked-decomp/tree/codex/dreadzone-wad-audit-update/native",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GillesLabrouse/rac-deadlocked-decomp",
+          "codex/dreadzone-wad-audit-update",
+          "native"
         ]
       },
       {
