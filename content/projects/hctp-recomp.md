@@ -18,27 +18,27 @@ homepage: null
 source:
   provider: github
   repository: BigDaddyJRich/hctp-recomp
-  repositoryId: '1416805844'
+  repositoryId: '1512976840'
   url: 'https://github.com/BigDaddyJRich/hctp-recomp'
 repository:
   archived: false
   defaultBranch: main
-  stars: 86
-  forks: 3
-  lastCommit: '2026-11-25T04:14:31Z'
+  stars: 11
+  forks: 0
+  lastCommit: '2026-12-26T20:09:26Z'
 latestRelease:
-  tag: v0.3.7
-  name: HCTP Recompiled 0.3.7
-  publishedAt: '2026-11-21T03:28:49Z'
-  url: 'https://github.com/BigDaddyJRich/hctp-recomp/releases/tag/v0.3.7'
+  tag: null
+  name: null
+  publishedAt: null
+  url: null
 activity:
   lastChecked: '2026-11-04T22:12:45.517Z'
-  lastSynchronized: '2026-12-25T10:33:24.172Z'
+  lastSynchronized: '2026-12-31T18:47:07.507Z'
 automation:
   sync: true
   github:
-    repoEtag: W/"9938de26aa722dbe68c9a79486ac5797849b6d2d12a6a3ad736a04d3ea79348c"
-    releasesEtag: W/"1d43bfa51e18d184e9c11279576417e66c4dc16b60ad7952cc86c465ad2757c1"
+    repoEtag: W/"f6509d7609be241a72f5a08c8fc88a4c9e684c05f2328c378977d9501e8474b8"
+    releasesEtag: '"9582a4305ac3a1eac12c6a57f953c83e20605e1de919f8cd43a32addd7dad6c3"'
 discovery:
   method: 'pending-promotion:pending-recheck'
   confidence: 85
